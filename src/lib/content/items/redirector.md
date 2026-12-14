@@ -1,0 +1,9 @@
+---
+title: Redirector
+---
+
+## Obtaining
+Redirectors can be crafted using eight smooth stone and a hopper. A redirector drops itself when mined with a pickaxe, or nothing with any other tool.
+
+## Usage
+A redirector holds a single stack of items that it evenly distributes between all adjacent containers except for other redirectors and hoppers pointing into the redirector. Items can only be put into a redirector using hoppers.

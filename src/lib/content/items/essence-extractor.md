@@ -1,0 +1,9 @@
+---
+title: Essence Extractor
+---
+
+## Obtaining
+An essence extractor can be crafted out of 2 iron ingots and 5 [mob essences](/mob-essence).
+
+## Usage
+When you kill a mob that has an associated essence with an essence extractor, it drops one additional essence seperate from whatever it would drop usually.

@@ -5,5 +5,5 @@
 		"types": ["$app/types", "node"],
 		"allowArbitraryExtensions": true
 	},
-	"include": ["src", "vite.config.ts", "prettier.config.js", "eslint.config.js"]
+	"include": ["src", "vite.config.ts", "prettier.config.ts", "eslint.config.js"]
 }

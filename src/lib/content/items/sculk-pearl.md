@@ -1,0 +1,9 @@
+---
+title: Sculk Pearl
+---
+
+## Obtaining
+Sculk pearls can be obtained from smelting sculk catalysts and also occasionally in ancient city loot chests.
+
+## Usage
+When used on a sculk block or a block that can be sculk converted, sculk spreads at that block in the same manner as a sculk catalyst.
