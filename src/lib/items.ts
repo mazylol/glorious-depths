@@ -1,3 +1,5 @@
+/// <reference types="vite/client" />
+
 import type { Component } from 'svelte';
 
 export interface ItemMetadata {
@@ -21,7 +23,12 @@ function getShortDescription(raw: string): string {
 
 	for (const line of markdown.split('\n')) {
 		const trimmed = line.trim();
-		if (!trimmed || trimmed.startsWith('#') || trimmed.startsWith('* ') || trimmed.startsWith('- ')) {
+		if (
+			!trimmed ||
+			trimmed.startsWith('#') ||
+			trimmed.startsWith('* ') ||
+			trimmed.startsWith('- ')
+		) {
 			continue;
 		}
 

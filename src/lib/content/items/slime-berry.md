@@ -3,9 +3,11 @@ title: Slime Berry
 ---
 
 ## Obtaining
+
 Slime berries can be obtained by using or breaking slime berry bushes, which naturally generate in mangrove swamps. Slime berries can also be crafted from four mud and a wheat seed.
 
 ## Usage
+
 slime berries can only be placed on mud.
 
 Eating a slime berry restores 2 nutrition and 0.1 saturation.

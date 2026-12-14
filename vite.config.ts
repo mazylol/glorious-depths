@@ -19,8 +19,7 @@ export default defineConfig({
 			unwrap_images: true,
 			extensions: ['.svx', '.md'],
 			frontmatter: {
-				parse: (raw): Record<string, unknown> =>
-					parseYaml(raw) as Record<string, unknown>
+				parse: (raw): Record<string, unknown> => parseYaml(raw) as Record<string, unknown>
 			},
 			plugins: [code_blocks(), figures(), anchors(), toc(), external_links(), page_data()]
 		}),

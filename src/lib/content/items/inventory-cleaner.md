@@ -3,9 +3,11 @@ title: Inventory Cleaner
 ---
 
 ## Obtaining
+
 An inventory cleaner can be crafted from four gold ingots and four soulcharged [phylacteries](/phylactery).
 
 ## Usage
+
 You can craft an inventory cleaner with exactly one other item to set its target, or craft it with no other items to make it inactive again. An active inventory cleaner converts copies of its target item in the main body of your inventory (not the hotbar or equipped items) into experience at a rate of two XP per stack. It converts items at a rate of one item every two seconds.
 
 An example: I have a wither skeleton farm, but those stone swords they drop really clutter up my inventory so I can't pick up rad loot like wither skulls. I build an inventory cleaner, craft it with one of the stone swords, and stick it in my inventory somewhere. Then, every two seconds, it deletes a stone sword from my inventory and grants me two experience.

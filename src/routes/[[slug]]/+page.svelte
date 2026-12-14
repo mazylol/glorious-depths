@@ -88,7 +88,7 @@
 		</div>
 	</section>
 
-	<dialog bind:this={modal} onclose={handleClose} class="modal">
+	<dialog bind:this={modal} onclose={handleClose} data-sveltekit-reset="false" class="modal">
 		<div
 			bind:this={modalBox}
 			class="modal-box max-h-[85vh] max-w-2xl overflow-y-auto border border-white/10 bg-[#272b2e] text-white"
@@ -159,7 +159,6 @@
 		color: #f16436;
 		text-decoration: underline;
 	}
-
 
 	.item-body :global(ul a) {
 		color: #f16436;

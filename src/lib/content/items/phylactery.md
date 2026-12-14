@@ -3,14 +3,17 @@ title: Phylactery
 ---
 
 ## Obtaining
+
 An empty phylactery can be crafted from four glass panes and four ingots. The ingots can be any combination of gold, iron, or copper.
 
 Phylacteries can be mined with any tool, but pickaxes are the fastest.
 
 ## Usage
+
 Empty phylacteries can be infused with the energies of Minecraft to make them useful for crafting.
 
 ### Basic Phylacteries
+
 **Soulcharged Phylactery**
 
 When sculk spreads onto an empty phylactery, it transforms into a Soulcharged Phylactery. [Catalyzing Containers](/catalyzing-container) also affect this change.
@@ -22,6 +25,7 @@ An empty phylactery that receives four consecutive random ticks while also recei
 Redstone phylacteries provide redstone power in the same way that redstone blocks do.
 
 ### Advanced Phylacteries
+
 Crafting four empty phylacteries with a nether star and four ingots (again, any combination of gold, iron, and copper) yields a Grand Phylactery, which can be infused with more powerful energies.
 
 **Phylactery of Untold Riches**

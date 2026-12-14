@@ -3,9 +3,11 @@ title: Item Splitter
 ---
 
 ## Obtaining
+
 Item splitters can be crafted from a dropper, two redstone, four smooth stone, a copper ingot, and an axe. They can be mined with any pickaxe.
 
 ## Usage
+
 An item splitter holds a single stack of items that it "splits apart" whenever it becomes powered by redstone. The input item is crafted into output items using a crafting recipe that turns a single input item into at least two output items, such as iron blocks into iron ingots.
 
 Crafted items are pushed into any container the item splitter might be facing in the same way that a hopper would do.

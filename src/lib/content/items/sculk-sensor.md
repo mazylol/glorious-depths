@@ -3,6 +3,7 @@ title: Sculk Sensor
 ---
 
 ## Changes
+
 During world generation, sculk sensors have a 10% chance to generate able to transform into sculk crabs. When these sculk sensors receive a player-caused vibration, they have a 90% chance to awaken as hostile sculk crabs.
 
 Using a [sculk berry](/sculk-berry), [sculk mushroom](/sculk-mushroom), or sculk fungus on a dormant sculk sensor consumes the item and allows the sculk sensor to become a crab following the usual rules.
