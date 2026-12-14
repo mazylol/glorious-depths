@@ -23,11 +23,10 @@ jobs:
 
       - name: Setup pnpm
         uses: pnpm/setup@v1
-        with: 
-            version: 12
-            runtime: node@22
-            cache: true
-
+        with:
+          version: 12
+          runtime: node@22
+          cache: true
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile

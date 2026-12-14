@@ -12,12 +12,20 @@ import { sveltekit } from '@sveltejs/kit/vite';
 import { defineConfig } from 'vite';
 import { parse as parseYaml } from 'yaml';
 
+function getBasePath(): '' | `/${string}` {
+	const path = process.env.BASE_PATH?.replace(/^\/+|\/+$/g, '');
+	return path ? `/${path}` : '';
+}
+
+const basePath = getBasePath();
+
 export default defineConfig({
 	plugins: [
 		mdsvex({
 			heading_ids: true,
 			unwrap_images: true,
 			extensions: ['.svx', '.md'],
+			links: { base: basePath },
 			frontmatter: {
 				parse: (raw): Record<string, unknown> => parseYaml(raw) as Record<string, unknown>
 			},
@@ -27,6 +35,7 @@ export default defineConfig({
 		enhancedImages(),
 		tailwindcss(),
 		sveltekit({
+			paths: { base: basePath },
 			extensions: ['.svelte', '.svx', '.md'],
 			compilerOptions: {
 				// Force runes mode for the project, except for libraries. Can be removed in svelte 6.
