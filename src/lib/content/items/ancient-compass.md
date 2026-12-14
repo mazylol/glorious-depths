@@ -1,6 +1,5 @@
 ---
 title: Ancient Compass
-<!-- shortDescription: An ancient compass is a special type of compass that points towards the reinforced deepslate frame of the nearest ancient city. -->
 ---
 
 ## Obtaining

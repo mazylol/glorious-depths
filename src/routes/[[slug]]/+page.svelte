@@ -30,7 +30,7 @@
 
 	function handleClose() {
 		if (page.params.slug) {
-			void goto(resolve('/[[slug]]', {}));
+			void goto(resolve('/[[slug]]', {}), { reset: false });
 		}
 	}
 </script>
@@ -105,7 +105,6 @@
 				</form>
 
 				<h2 class="pr-8 text-2xl font-bold">{selectedItem.title}</h2>
-				<p class="mt-2 text-sm text-white/70">{selectedItem.shortDescription}</p>
 
 				<div
 					class="item-body mt-6 border-t border-white/10 pt-4 text-sm leading-relaxed text-white/85"

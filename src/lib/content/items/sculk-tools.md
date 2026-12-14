@@ -3,7 +3,7 @@ title: Sculk Tools
 ---
 
 ## Obtaining
-The full set of sculk tools and armor can be crafted from [sculk ingots](/sculk-lymph-bottle) and echo shards.
+The full set of sculk tools and armor can be crafted from [sculk ingots](/sculk-lymph-bottle) and [echo](/echo) shards.
 
 ## Usage
 Sculk tools are a diamond-tier item with far less durability but much higher mining speed than diamond tools.

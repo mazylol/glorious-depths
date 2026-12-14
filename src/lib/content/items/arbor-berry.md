@@ -1,6 +1,5 @@
 ---
 title: Arbor Berry
-<!-- shortDescription:  -->
 ---
 
 ## Obtaining

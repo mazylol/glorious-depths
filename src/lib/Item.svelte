@@ -7,7 +7,7 @@
 
 <a
 	href={resolve('/[[slug]]', { slug: item.slug })}
-	data-sveltekit-noscroll
+	data-sveltekit-reset="false"
 	class="flex h-full w-full flex-col rounded-xl border border-white/10 bg-white/5 p-6 text-left transition hover:border-white/25 hover:bg-white/10"
 >
 	<h3 class="text-lg font-semibold text-white">{item.title}</h3>

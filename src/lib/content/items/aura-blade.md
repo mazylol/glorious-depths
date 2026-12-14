@@ -1,6 +1,5 @@
 ---
 title: Aura Blade
-<!-- shortDescription: Aura blades are a powerful weapon that can be crafted from eight aura disks. -->
 ---
 
 ## Obtaining

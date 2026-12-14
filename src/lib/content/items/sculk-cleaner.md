@@ -13,8 +13,8 @@ Sculk cleaners are containers that can hold up to three stacks of items. One is 
 Each prismarine crystal provides 36 seconds of sculk cleaning time. It takes 12 seconds to clean a single sculk item, reduced by 1.5 seconds for each orthogonally adjacent block that contains water. The following is a list of the items a sculk cleaner will convert.
 
 * Vanilla Sculk -> Deepslate
-* Soul Sculk -> Soul Soil
-* Sculk Light -> Shroomlight
-* Vibrant Sculk -> Mycelium
+* [Soul Sculk](/soul-sculk) -> Soul Soil
+* [Sculk Light](/sculk-light) -> Shroomlight
+* [Vibrant Sculk](/vibrant-sculk) -> Mycelium
 * Sculk Ores -> Corresponding deepslate ore
 * Deep Upgrade Template -> Netherite Upgrade Template

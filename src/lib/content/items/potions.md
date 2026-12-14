@@ -8,7 +8,7 @@ Potions of Darkness can be brewed from awkward potions and [sculk mushrooms](/sc
 Potions of Darkness inflict the Darkness effect for 15 seconds. Brewing them with redstone dust triples the duration.
 
 ## Potion of Vibration Sense
-Potions of Vibration Sense can be brewed from awkward potions and a sculk sensor. They can also be found in ancient city loot chests with a 3/16 chance.
+Potions of Vibration Sense can be brewed from awkward potions and a [sculk sensor](/sculk-sensor). They can also be found in ancient city loot chests with a 3/16 chance.
 
 A Potion of Vibration Sense gives the [Vibration Sense](/vibration-sense-effect) effect for three minutes.
 
@@ -39,7 +39,7 @@ Sparkling Potions can be brewed from Awkward Potions using a diamond.
 Sparkling potions have no effect by themselves, but can be brewed into Potions of Wealth with a [Phylactery](/phylactery) of Untold Riches.
 
 ## Potion of Wealth
-Potions of Wealth can be brewed from Sparkling Potions using a phylactery of untold riches.
+Potions of Wealth can be brewed from Sparkling Potions using a [phylactery](/phylactery) of untold riches.
 When drunk, potions of wealth apply [Wealth](/wealth-effect), giving the drinker some valuable minerals.
 
 Potions of Wealth can be strengthened by brewing them with glowstone dust, causing them to apply Wealth II instead.

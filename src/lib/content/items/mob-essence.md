@@ -5,7 +5,7 @@ title: Mob Essence
 ## Obtaining
 Mob essences can be obtained by killing most hostile mobs. Using a [essence extractor](/essence-extractor) yields an additional essence and can also be used to get essences of passive mobs. Wandering traders have a 15% chance to trade a random hostile mob essence.
 
-The following mobs have essences. Essences marked with a * can only be obtained using an essence extractor.
+The following mobs have essences. Essences marked with a * can only be obtained using an [essence extractor](/essence-extractor).
 * bee*
 * blaze
 * cat*

@@ -13,6 +13,6 @@ A catalyzing container is a container that holds up to 27 items, same as a stand
 Catalyzing containers can also convert netherite upgrade templates into deep upgrade templates.
 
 ## Upgrades
-Crafting a catalyzing container with three diamonds, four sculk ingots, and Phylactery of Untold Riches yields a Catalyzing Container of Wealth. A container of wealth has a 1/16 chance to convert stone-type blocks into sculk ores of any vanilla mineral, with diamond being the rarest (1/30 chance) and copper and redstone being the most common (1/6 chance each).
+Crafting a catalyzing container with three diamonds, four sculk ingots, and [Phylactery](/phylactery) of Untold Riches yields a Catalyzing Container of Wealth. A container of wealth has a 1/16 chance to convert stone-type blocks into sculk ores of any vanilla mineral, with diamond being the rarest (1/30 chance) and copper and redstone being the most common (1/6 chance each).
 
 Crafting a catalyzing container with four stone blocks, two redstone blocks, and two Redstone Phylacteries yields a Redstone Catalyst. Redstone catalysts do not produce sculk at all. Instead, they turn most mineral blocks into redstone blocks and common dust-like items (glowstone dust, gunpowder, sugar) into redstone dust when entities die nearby.
