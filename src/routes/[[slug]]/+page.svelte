@@ -16,7 +16,14 @@
 
 	let filteredItems = $derived.by(() => {
 		const q = search.trim().toLowerCase();
-		return q ? items.filter((item) => item.searchText.includes(q)) : items;
+		return q
+			? items
+					.filter((item) => item.searchText.includes(q))
+					.sort(
+						(a, b) =>
+							Number(b.title.toLowerCase().includes(q)) - Number(a.title.toLowerCase().includes(q))
+					)
+			: items;
 	});
 
 	$effect(() => {
