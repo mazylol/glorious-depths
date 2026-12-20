@@ -29,9 +29,19 @@
 	$effect(() => {
 		if (selectedItem) {
 			modalBox.scrollTop = 0;
-			if (!modal.open) modal.showModal();
+			if (!modal.open) {
+				if (typeof modal.showModal === 'function') {
+					modal.showModal();
+				} else {
+					modal.setAttribute('open', '');
+				}
+			}
 		} else if (modal.open) {
-			modal.close();
+			if (typeof modal.close === 'function') {
+				modal.close();
+			} else {
+				modal.removeAttribute('open');
+			}
 		}
 	});
 
