@@ -59,10 +59,13 @@
 	{/if}
 </svelte:head>
 
-<main class="min-h-screen bg-[#202325]">
-	<section class="hero min-h-96 bg-cover bg-center" style="background-image: url({deepdark});">
+<main class="min-h-screen bg-[#052a32]">
+	<section
+		class="hero min-h-96 overflow-hidden rounded-b-3xl bg-cover bg-center"
+		style="background-image: url({deepdark});"
+	>
 		<div class="hero-overlay bg-black/55"></div>
-		<div class="hero-content px-6 py-20 text-center text-white">
+		<div class="hero-content px-6 pt-20 pb-14 text-center text-white">
 			<div class="max-w-2xl">
 				<h1 class="text-5xl font-bold tracking-tight sm:text-6xl">Glorious Depths</h1>
 				<p class="mt-6 text-base leading-relaxed text-white/85 sm:text-lg">
@@ -74,15 +77,17 @@
 					href="https://www.curseforge.com/minecraft/mc-mods/glorious-depths"
 					target="_blank"
 					rel="noopener noreferrer"
-					class="mt-6 inline-flex items-center gap-2 rounded-lg bg-[#f16436] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#e55b2d]"
+					class="mt-12 inline-flex items-center gap-2 rounded-lg bg-[#f16436] px-6 py-3 text-base font-semibold text-white transition hover:bg-[#e55b2d]"
 				>
 					Download on CurseForge
 				</a>
 			</div>
 		</div>
 	</section>
-	<section id="deep-dark" class="mx-auto max-w-7xl px-6 py-12">
-		<label class="input">
+	<section id="deep-dark" class="mx-auto max-w-[96rem] px-6 py-12">
+		<label
+			class="input mx-auto flex w-full max-w-md rounded-full border-white/15 bg-[#0b343b] text-white transition-colors focus-within:border-[#67e8f9] focus-within:outline-[#67e8f9]"
+		>
 			<svg class="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
 				<g
 					stroke-linejoin="round"
@@ -95,10 +100,16 @@
 					<path d="m21 21-4.3-4.3"></path>
 				</g>
 			</svg>
-			<input type="search" aria-label="Search" placeholder="Search" bind:value={search} />
+			<input
+				type="search"
+				aria-label="Search"
+				placeholder="Search"
+				class="placeholder:text-white/50"
+				bind:value={search}
+			/>
 		</label>
 
-		<div class="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+		<div class="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
 			{#each filteredItems as item (item.slug)}
 				<Item {item} />
 			{/each}
@@ -108,7 +119,7 @@
 	<dialog bind:this={modal} onclose={handleClose} data-sveltekit-reset="false" class="modal">
 		<div
 			bind:this={modalBox}
-			class="modal-box max-h-[85vh] max-w-2xl overflow-y-auto border border-white/10 bg-[#272b2e] text-white"
+			class="modal-box max-h-[85vh] max-w-2xl overflow-y-auto border border-white/15 bg-[#0b343b] text-white"
 		>
 			{#if selectedItem}
 				{@const Content = selectedItem.Content}
@@ -124,7 +135,7 @@
 				<h2 class="pr-8 text-2xl font-bold">{selectedItem.title}</h2>
 
 				<div
-					class="prose prose-sm mt-6 max-w-none border-t border-white/10 pt-4 prose-invert prose-a:text-[#f16436]"
+					class="prose prose-sm mt-6 max-w-none border-t border-white/10 pt-4 prose-invert prose-a:text-[#67e8f9] prose-a:decoration-[#67e8f9]/60 hover:prose-a:text-[#a5f3fc]"
 				>
 					<Content />
 				</div>
