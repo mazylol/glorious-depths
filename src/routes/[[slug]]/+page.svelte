@@ -114,7 +114,7 @@
 				<h2 class="pr-8 text-2xl font-bold">{selectedItem.title}</h2>
 
 				<div
-					class="item-body mt-6 border-t border-white/10 pt-4 text-sm leading-relaxed text-white/85"
+					class="prose prose-sm mt-6 max-w-none border-t border-white/10 pt-4 prose-invert prose-a:text-[#f16436]"
 				>
 					<Content />
 				</div>
@@ -126,49 +126,3 @@
 		</form>
 	</dialog>
 </main>
-
-<style>
-	.item-body :global(h2) {
-		margin-top: 1.25rem;
-		margin-bottom: 0.5rem;
-		font-size: 1rem;
-		font-weight: 600;
-		color: white;
-	}
-
-	.item-body :global(h2:first-child) {
-		margin-top: 0;
-	}
-
-	.item-body :global(h3) {
-		margin-top: 1rem;
-		margin-bottom: 0.5rem;
-		font-size: 0.875rem;
-		font-weight: 600;
-		color: white;
-	}
-
-	.item-body :global(p + p) {
-		margin-top: 0.75rem;
-	}
-
-	.item-body :global(ul) {
-		margin-top: 0.5rem;
-		list-style-type: disc;
-		padding-left: 1.25rem;
-	}
-
-	.item-body :global(li + li) {
-		margin-top: 0.25rem;
-	}
-
-	.item-body :global(p a) {
-		color: #f16436;
-		text-decoration: underline;
-	}
-
-	.item-body :global(ul a) {
-		color: #f16436;
-		text-decoration: underline;
-	}
-</style>

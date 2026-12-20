@@ -19,7 +19,6 @@
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
-		"@mdsvex/plugin-anchors": "^0.1.0",
 		"@mdsvex/plugin-code-blocks": "^0.1.0",
 		"@mdsvex/plugin-external-links": "^0.1.0",
 		"@mdsvex/plugin-figures": "^0.1.0",

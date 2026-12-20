@@ -11,9 +11,6 @@ importers:
       '@eslint/js':
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.17.0(jiti@2.7.0))
-      '@mdsvex/plugin-anchors':
-        specifier: ^0.1.0
-        version: 0.1.1(mdsvex@1.2.0(svelte@5.60.2(@typescript-eslint/types@8.75.0))(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))
       '@mdsvex/plugin-code-blocks':
         specifier: ^0.1.0
         version: 0.1.1(mdsvex@1.2.0(svelte@5.60.2(@typescript-eslint/types@8.75.0))(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.60.2(@typescript-eslint/types@8.75.0))
@@ -368,11 +365,6 @@ packages:
 
   '@mdsvex/parse@1.2.0':
     resolution: {integrity: sha512-I9OrivpH9aGrLVC+Psnb+YURockep6E47LmgHZ+OtPOfujHkt+gmCw25ceuDsn2dfZgZDDOI1NyoZaqJR2bCGA==}
-
-  '@mdsvex/plugin-anchors@0.1.1':
-    resolution: {integrity: sha512-uu2EnxVAnrl1aVHkHeUN5hhfx+F6KMa+zWKO25BTZpwZsbJuvlk/tejNG9EN65baOuUd7OUN5J9Iuz892uXqvg==}
-    peerDependencies:
-      mdsvex: ^1.0.0-next.2
 
   '@mdsvex/plugin-code-blocks@0.1.1':
     resolution: {integrity: sha512-tmTy0qG2DBuHIqlSbqs62E8qgyK/E6rsNP/SDZnWuHnArcIw2H3O8BUlnCf5R3+bXw8c+oZMJCUki63Whx1qOw==}
@@ -1816,10 +1808,6 @@ snapshots:
   '@keyv/serialize@1.1.1': {}
 
   '@mdsvex/parse@1.2.0': {}
-
-  '@mdsvex/plugin-anchors@0.1.1(mdsvex@1.2.0(svelte@5.60.2(@typescript-eslint/types@8.75.0))(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))':
-    dependencies:
-      mdsvex: 1.2.0(svelte@5.60.2(@typescript-eslint/types@8.75.0))(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
 
   '@mdsvex/plugin-code-blocks@0.1.1(mdsvex@1.2.0(svelte@5.60.2(@typescript-eslint/types@8.75.0))(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.60.2(@typescript-eslint/types@8.75.0))':
     dependencies:
