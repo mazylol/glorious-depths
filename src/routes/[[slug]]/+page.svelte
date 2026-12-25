@@ -61,11 +61,11 @@
 
 <main class="min-h-screen bg-[#052a32]">
 	<section
-		class="hero min-h-96 overflow-hidden rounded-b-3xl bg-cover bg-center"
+		class="hero min-h-96 overflow-hidden rou bg-cover bg-center"
 		style="background-image: url({deepdark});"
 	>
 		<div class="hero-overlay bg-black/55"></div>
-		<div class="hero-content px-6 pt-20 pb-14 text-center text-white">
+		<div class="hero-content px-6 pt-20 pb-20 text-center text-white">
 			<div class="max-w-2xl">
 				<h1 class="text-5xl font-bold tracking-tight sm:text-6xl">Glorious Depths</h1>
 				<p class="mt-6 text-base leading-relaxed text-white/85 sm:text-lg">
@@ -84,7 +84,7 @@
 			</div>
 		</div>
 	</section>
-	<section id="deep-dark" class="mx-auto max-w-[96rem] px-6 py-12">
+	<section id="deep-dark" class="mx-auto max-w-384 px-6 py-12">
 		<label
 			class="input mx-auto flex w-full max-w-md rounded-full border-white/15 bg-[#0b343b] text-white transition-colors focus-within:border-[#67e8f9] focus-within:outline-[#67e8f9]"
 		>
