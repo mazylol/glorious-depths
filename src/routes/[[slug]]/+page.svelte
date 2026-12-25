@@ -61,7 +61,7 @@
 
 <main class="min-h-screen bg-[#052a32]">
 	<section
-		class="hero min-h-96 overflow-hidden rou bg-cover bg-center"
+		class="rou hero min-h-96 overflow-hidden bg-cover bg-center"
 		style="background-image: url({deepdark});"
 	>
 		<div class="hero-overlay bg-black/55"></div>
@@ -122,7 +122,7 @@
 			class="modal-box max-h-[85vh] max-w-2xl overflow-y-auto border border-white/15 bg-[#0b343b] text-white"
 		>
 			{#if selectedItem}
-				{@const Content = selectedItem.Content}
+				{const Content = $derived(selectedItem.Content)}
 				<form method="dialog">
 					<button
 						aria-label="Close"
