@@ -23,7 +23,7 @@ title: A Sample Title
 
 - list
 
-## an h3
+### an h3
 
 more content
 
