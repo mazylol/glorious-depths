@@ -1,54 +1,35 @@
-# sv
+# glorious-depths (wiki)
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+## Merry Christmas Alex!
 
-## Creating a project
+I stumbled upon your documentation page for the mod and felt like it could use a refresh. It's been a minute since I've done web development too, so this felt like a fun way to knock off some rust and make you something useful. The repo is yours and should live under your GitHub Pages site once transferred. You may just need to re-trigger the workflow (or check Pages settings) so it builds and publishes.
 
-If you're seeing this, you've probably already done this step. Congrats!
+## Tech Stack
 
-```sh
-# create a new project
-npx sv create my-app
+- [SvelteKit](https://svelte.dev/docs/kit/introduction)
+- [TailwindCSS](https://tailwindcss.com/) (w/typography)
+- [MDsveX](https://github.com/pngwn/mdsvex)
+
+**Requires NodeJS 22**
+
+Individual documentation items live under `src/lib/content/items` as markdown files. They look like this:
+
+```md
+---
+title: A Sample Title
+---
+
+## an h2
+
+- list
+
+## an h3
+
+more content
+
+etc.
 ```
 
-To recreate this project with the same configuration:
+Note: the file names directly correspond to their URL. So `brand-new-item.md` becomes `https://the-alex-g.github.io/glorious-depths/brand-new-item`.
 
-```sh
-# recreate this project
-pnpm dlx sv@1.9.0 create --template minimal --types ts --add prettier eslint tailwindcss="plugins:none" enhanced-img sveltekit-adapter="adapter:static" --install pnpm glorious-depths
-```
-
-## Adding features
-
-Add features to your project with `sv add`:
-
-```sh
-npx sv add
-```
-
-For example, to add Tailwind CSS:
-
-```sh
-npx sv add tailwindcss
-```
-
-## Developing
-
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
-
-```sh
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
-
-## Building
-
-To create a production version of your app:
-
-```sh
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
+I am not sure how familiar you are with node/npm. So, just to cover the important bases: For local development run `npm install` then `npm run dev` to install dependencies and run the dev server. `npm run format` is also pretty useful.
